@@ -1,0 +1,17 @@
+centro_costo,categoria,mes,presupuesto,real
+CAPEX-Infraestructura,Inversion,2026-06,850000,1120000
+CAPEX-Infraestructura,Inversion,2026-07,850000,905000
+OPEX-Personal,Gasto Operativo,2026-06,420000,415000
+OPEX-Personal,Gasto Operativo,2026-07,420000,418000
+OPEX-Marketing,Gasto Operativo,2026-06,180000,265000
+OPEX-Marketing,Gasto Operativo,2026-07,180000,240000
+OPEX-Tecnologia,Gasto Operativo,2026-06,95000,93000
+OPEX-Tecnologia,Gasto Operativo,2026-07,95000,140000
+Ingresos-ProductoA,Ingreso,2026-06,1200000,1150000
+Ingresos-ProductoA,Ingreso,2026-07,1200000,980000
+Ingresos-ProductoB,Ingreso,2026-06,650000,720000
+Ingresos-ProductoB,Ingreso,2026-07,650000,710000
+OPEX-Logistica,Gasto Operativo,2026-06,310000,308000
+OPEX-Logistica,Gasto Operativo,2026-07,310000,312000
+CAPEX-Equipamiento,Inversion,2026-06,220000,215000
+CAPEX-Equipamiento,Inversion,2026-07,220000,410000
